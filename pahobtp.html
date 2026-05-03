@@ -1,0 +1,361 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solidis Génie Civil | Ingénierie, BTP & Infrastructures</title>
+  <meta name="description" content="Entreprise de génie civil: étude, conception, construction et maintenance d'ouvrages. Routes, bâtiments, ponts, hydraulique, fondations." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">
+        <!-- Logo minimal en SVG -->
+        <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M3 3h18v3H3zM5 8h14l-2 10H7zM9 20h6v1H9z"/>
+        </svg>
+        <span>Solidis Génie Civil</span>
+      </a>
+      <nav class="nav" aria-label="Menu principal">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+        <ul id="nav-menu" class="nav__list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cta cta--small" href="#contact">Demander un devis</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="accueil" class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Nous bâtissons des infrastructures durables, sûres et efficaces</h1>
+        <p>Étude, conception et réalisation de travaux de génie civil. Nous transformons les plans en ouvrages qui résistent au temps.</p>
+        <div class="hero__actions">
+          <a class="cta" href="#services">Voir nos services</a>
+          <a class="cta cta--ghost" href="#projets">Découvrir nos projets</a>
+        </div>
+        <ul class="hero__stats" aria-label="Indicateurs clés">
+          <li><strong>15+ ans</strong><span>Expérience</span></li>
+          <li><strong>120+</strong><span>Projets livrés</span></li>
+          <li><strong>ISO 9001</strong><span>Qualité certifiée</span></li>
+        </ul>
+      </div>
+      <figure class="hero__image">
+        <img src="images/chantier-hero.jpg" alt="Chantier de construction de pont et équipe d'ingénieurs" />
+        <figcaption>Exécution de travaux routiers et ouvrages d'art</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Nos services</h2>
+      <p class="section__intro">De l'étude à la maintenance, nous couvrons toutes les phases du cycle de vie des ouvrages.</p>
+      <div class="grid cards">
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🏗️</div>
+          <h3>Structures & bâtiments</h3>
+          <p>Conception et construction de bâtiments publics et privés, optimisation des structures en béton et acier.</p>
+          <ul class="list">
+            <li>Calculs et APS/APD</li>
+            <li>Plans d'exécution</li>
+            <li>Contrôle qualité sur site</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🛣️</div>
+          <h3>Routes & ouvrages d'art</h3>
+          <p>Études géotechniques, tracé, dimensionnement, construction de routes, ponts et dalots.</p>
+          <ul class="list">
+            <li>Topographie & géotechnique</li>
+            <li>Drainage & assainissement</li>
+            <li>Suivi de chantier</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">💧</div>
+          <h3>Hydraulique & assainissement</h3>
+          <p>Réseaux d'eau potable, stations de pompage, bassins de rétention et traitement des eaux.</p>
+          <ul class="list">
+            <li>Études hydrauliques</li>
+            <li>Modélisation & BIM</li>
+            <li>Maintenance préventive</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🧱</div>
+          <h3>Fondations & géotechnique</h3>
+          <p>Reconnaissances de sols, fondations profondes, confortement et renforcement de structures.</p>
+          <ul class="list">
+            <li>Sondages & essais in situ</li>
+            <li>Pieux & micropieux</li>
+            <li>Stabilité des talus</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets" class="section section--alt">
+    <div class="container">
+      <h2>Projets récents</h2>
+      <p class="section__intro">Un aperçu de nos réalisations. Chaque ouvrage répond à des exigences techniques et environnementales strictes.</p>
+      <div class="grid gallery">
+        <figure class="gallery__item">
+          <img src="images/projet-pont.jpg" alt="Pont béton précontraint livré en milieu urbain" />
+          <figcaption>Pont urbain en béton précontraint</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/projet-route.jpg" alt="Reprofilage et bitumage d'une route nationale" />
+          <figcaption>Réhabilitation de route nationale</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/projet-hydraulique.jpg" alt="Station de traitement des eaux" />
+          <figcaption>Station de traitement des eaux</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/projet-batiment.jpg" alt="Immeuble de bureaux R+6 livré avec certification" />
+          <figcaption>Bâtiment tertiaire certifié</figcaption>
+        </figure>
+      </div>
+      <a class="cta cta--ghost" href="#">Voir plus de projets</a>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section id="temoignages" class="section">
+    <div class="container">
+      <h2>Ce que disent nos clients</h2>
+      <div class="testimonials">
+        <blockquote class="testimonial">
+          <p>"Respect des délais et qualité irréprochable. Leur maîtrise technique nous a évité des surcoûts."</p>
+          <footer>-- Direction des Infrastructures Urbaines</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Équipe réactive, solutions robustes et un suivi de chantier exemplaire."</p>
+          <footer>-- Société d'Énergie & Hydraulique</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section--highlight">
+    <div class="container contact__inner">
+      <div class="contact__content">
+        <h2>Contact & devis</h2>
+        <p>Parlez-nous de votre projet et recevez une proposition technique et financière.</p>
+        <ul class="list">
+          <li><strong>Adresse:</strong> Yaoundé, Cameroun</li>
+          <li><strong>Tél.:</strong> +237 6XX XXX XXX</li>
+          <li><strong>Email:</strong> contact@solidis-gc.com</li>
+        </ul>
+      </div>
+      <form class="form" action="#" method="post" aria-label="Formulaire de contact">
+        <div class="form__row">
+          <label for="name">Nom complet</label>
+          <input id="name" name="name" type="text" placeholder="Ex: Jean Ndongo" required />
+        </div>
+        <div class="form__row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="exemple@domaine.com" required />
+        </div>
+        <div class="form__row">
+          <label for="phone">Téléphone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+237 ..." />
+        </div>
+        <div class="form__row">
+          <label for="service">Type de service</label>
+          <select id="service" name="service">
+            <option>Études & conception</option>
+            <option>Construction & suivi</option>
+            <option>Hydraulique & assainissement</option>
+            <option>Fondations & géotechnique</option>
+          </select>
+        </div>
+        <div class="form__row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Décrivez votre besoin..."></textarea>
+        </div>
+        <button class="cta" type="submit">Envoyer la demande</button>
+        <p class="form__note">En envoyant ce formulaire, vous acceptez notre politique de confidentialité.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__text">Solidis Génie Civil</span>
+        <p>Ingénierie, BTP & Infrastructures -- nous bâtissons pour durer.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+      <p class="footer__copy">© <span id="year"></span> Solidis Génie Civil. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><style>:root{
+  --bg: #0f172a;        /* slate-900 */
+  --bg-alt: #0b1222;
+  --text: #e5e7eb;      /* gray-200 */
+  --muted: #a1a1aa;     /* gray-400 */
+  --primary: #f59e0b;   /* amber-500 */
+  --primary-ghost: rgba(245, 158, 11, 0.15);
+  --card: #111827;      /* gray-900 */
+  --border: #1f2937;    /* gray-800 */
+  --success: #22c55e;
+  --container: 1100px;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--bg), var(--bg-alt));
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
+
+.container { max-width: var(--container); margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.header__inner { display: flex; align-items: center; gap: 20px; justify-content: space-between; padding: 14px 0; }
+.logo { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; }
+.nav__toggle {
+  display: none; background: none; border: 1px solid var(--border);
+  color: var(--text); padding: 8px 12px; border-radius: 8px; cursor: pointer;
+}
+.nav__list { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+.nav__list a { color: var(--text); text-decoration: none; padding: 8px 2px; border-bottom: 2px solid transparent; }
+.nav__list a:hover { border-color: var(--primary); }
+
+.cta {
+  display: inline-block; background: var(--primary); color: #1f2937;
+  text-decoration: none; padding: 12px 18px; border-radius: 10px;
+  font-weight: 700; box-shadow: var(--shadow);
+}
+.cta--ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.cta--small { padding: 8px 12px; box-shadow: none; }
+
+/* Hero */
+.hero { padding: 60px 0; }
+.hero__inner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 30px; align-items: center; }
+.hero h1 { font-size: 2.2rem; margin: 0 0 10px; }
+.hero__actions { display: flex; gap: 12px; margin: 16px 0 20px; }
+.hero__stats { display: flex; gap: 20px; list-style: none; padding: 0; margin: 20px 0 0; }
+.hero__stats li { background: var(--card); border: 1px solid var(--border); padding: 12px 16px; border-radius: 10px; }
+.hero__image figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+
+/* Sections */
+.section { padding: 60px 0; }
+.section--alt { background: rgba(17, 24, 39, 0.6); }
+.section--highlight { background: linear-gradient(180deg, var(--bg-alt), #0a1426); }
+.section h2 { font-size: 1.8rem; margin: 0 0 10px; }
+.section__intro { color: var(--muted); margin-bottom: 24px; }
+
+/* Grid & cards */
+.grid { display: grid; gap: 20px; }
+.cards { grid-template-columns: repeat(4, 1fr); }
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px;
+}
+.card__icon { font-size: 1.6rem; margin-bottom: 8px; }
+.list { margin: 10px 0 0; padding-left: 18px; }
+
+/* Gallery */
+.gallery { grid-template-columns: repeat(4, 1fr); }
+.gallery__item { background: var(--card); border: 1px solid var(--border); padding: 10px; border-radius: var(--radius); }
+
+/* Testimonials */
+.testimonials { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.testimonial {
+  background: var(--card); border: 1px solid var(--border); padding: 16px; border-radius: var(--radius);
+}
+.testimonial footer { color: var(--muted); margin-top: 8px; }
+
+/* Contact */
+.contact__inner { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 24px; align-items: start; }
+.form { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+.form__row { display: grid; gap: 8px; margin-bottom: 12px; }
+.form input, .form select, .form textarea {
+  width: 100%; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: #0b1326; color: var(--text);
+}
+.form__note { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+
+/* Footer */
+.footer { border-top: 1px solid var(--border); padding: 30px 0; }
+.footer__inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: start; }
+.footer__links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.footer__links a { color: var(--text); text-decoration: none; }
+.footer__copy { color: var(--muted); margin-top: 10px; }
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .hero__inner { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .testimonials { grid-template-columns: 1fr; }
+  .contact__inner { grid-template-columns: 1fr; }
+  .footer__inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .nav__toggle { display: inline-block; }
+  .nav__list { display: none; flex-direction: column; gap: 12px; background: var(--card); padding: 12px; border-radius: 10px; border: 1px solid var(--border); position: absolute; right: 20px; top: 60px; width: min(280px, 90vw); }
+  .nav__list.is-open { display: flex; }
+  .hero h1 { font-size: 1.6rem; }
+}</style><script>// Menu mobile
+const toggle = document.querySelector('.nav__toggle');
+const menu = document.getElementById('nav-menu');
+if (toggle && menu) {
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+}
+
+// Année dynamique dans le footer
+const yearSpan = document.getElementById('year');
+if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+// Soumission basique du formulaire (démo)
+// Remplace action="#" par ton endpoint (ex: Formspree, backend Node/PHP)
+const form = document.querySelector('.form');
+if (form) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('Votre demande a bien été envoyée. Nous vous contacterons sous peu.');
+    form.reset();
+  });
+}</script>
